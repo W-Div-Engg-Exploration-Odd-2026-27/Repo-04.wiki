@@ -1,5 +1,5 @@
 Desk Assistant Robot
-Absolutely. Here is a **GitHub-ready****`index.html`** that presents your robot requirements as a clean, responsive webpage with separate sections for **Objectives, Functions, and Constraints**.
+ Absolutely. Here is a **GitHub-ready****`index.html`** that presents your robot requirements as a clean, responsive webpage with separate sections for **Objectives, Functions, and Constraints**.
 
 :::writing{variant="standard" id="58321" title="GitHub-ready Robot Requirements HTML"}
 
@@ -437,4 +437,4 @@ Absolutely. Here is a **GitHub-ready****`index.html`** that presents your robot 
 
 Save this as **`index.html`** in your GitHub repository. GitHub Pages can then use it as the main webpage.
 
-I also classified **obstacle detection and cliff detection as functions**, since they describe actions the robot must perform.
+I also classified **obstacle detection and cliff detection as
