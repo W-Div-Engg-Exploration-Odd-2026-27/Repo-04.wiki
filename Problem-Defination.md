@@ -1,56 +1,118 @@
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
-  | Questions | Answers | Objective | Function | Constraint
--- | -- | -- | -- | -- | --
-1 | what is the ain purpose of the desk assistant robot? | Assist the user with quick tool delivery and desk management | ✅ |   |  
-2 | What can the robot deliver? | Small tools,stationary,components,and other desk items |   | ✅ |  
-3 | How does the user request an item? | The user can give a command using buttons or simple interface |   | ✅ |  
-4 | How does the robot move? | It moves using motor driven wheels |   | ✅ |  
-5 | What is the maximum payload the robot can carry? | Up to 500 grams |   |   | ✅
-6 | What are the maximum physical dimensions of the robot? | Footprint cannot exceed 20cmx20cmx15cm |   |   | ✅
-7 | How does the robot detect obstacles? | Ultrasonic sensors detect obstacles | ✅ |   |  
-8 | How does the robot detect avoid falling off edges? | IR cliff sensors detect desk boundaries | ✅ |   |  
-9 | How long must the robot operate on a single battery charge? | Minimum 2 hours of continuous operation |   |   | ✅
-10 | What is the goal regrading user reach time? | Deliver requested tools within 10 seconds across a standard desk surface | ✅ |   |  
-11 | What is the maximum allowable operational noise level? | Noise must not exceed 45dB measured at 1-meter distance |   |   | ✅
-12 | How is the system powered? | Powered by a 2S/3S Li-ion battery pack |   | ✅ |  
-13 | How is the system recharged? | Rechargeble via a 5V/2A USB-C port |   | ✅ |  
-14 | What is the maximum acceptable total weight of the robot? | Total empty weight must not exceed 1.5kg |   |   | ✅
-15 | What is the total devepolment and production cost limit? | Bill of materials cost must remain under Rs.3500 |   |   | ✅
-16 | What is goal regarding ease of maintenance and assembly? | Designed modularly so worn wheels or battery can be replaced in 5 minutes | ✅ |   |  
-  | PROBLEM DEFINATION |  
-  | Problem Definition version 1.1:-
-  | Design a compact,quiet desk assistant robot that delivers small tools and stationary within 10 seconds to improve workspace efficiency. Using ultrasonic and IR sensors to avoid obstacles and desk edges.
-  | Feature a modular structure enabling wheel or battery replacement in under 5 minutes.
-  |  
-  | Problem Definition version 1.2:-
-  | Design a compact,quiet desk assistant robot that delivers small tools and stationary within 10 seconds to improve workspace efficiency. Using ultrasonic and IR sensors to avoid obstacles and desk edges.
-  | Feature a modular structure enabling wheel or battery replacement in under 5 minutes.The robot must be developed within a Bill of Materials budget of Rs.3500 while strictly maintaining an empty
-  | weight below 1.5kg and maximum physical dimensions within 20cm x 20cm x 15cm. Additionally, its operation limits require a noise level not exceeding 45 dB at 1 mater,  a minimum continuous
-  | runtime of 2 hours on a single charge, and an edge-detection safety boundary to avoid falls.
-  |  
-  | Problem Definition version 1.3:-
-  | Design a compact,quiet desk assistant robot that delivers small tools and stationary within 10 seconds to improve workspace efficiency. Using ultrasonic and IR sensors to avoid obstacles and desk edges.
-  | Feature a modular structure enabling wheel or battery replacement in under 5 minutes.The robot must be developed within a Bill of Materials budget of Rs.3500 while strictly maintaining an empty
-  | weight below 1.5kg and maximum physical dimensions within 20cm x 20cm x 15cm. Additionally, its operation limits require a noise level not exceeding 45 dB at 1 mater,  a minimum continuous
-  | runtime of 2 hours on a single charge, and an edge-detection safety boundary to avoid falls. The system accept user commands via buttons or simple interface to deliver small tools,stationary, and
-  | desk components across the desk using motor-driven wheels. Operationally, the robotic platform must be powered by an onboard 2S/3S Li-ion battery pack and support recharging via a standard
-  | 5V/2A USB-C port
-  |  
-  |  
-  |  
-  |   |   |   |   |  
-  |   |   |   |   |  
-  |   |   |   |   |  
-  |   |   |   |   |  
-  |   |   |   |   |  
-  |   |   |   |   |  
-  |   |   |   |   |  
-  |   |   |   |   |  
-  |   |   |   |   |  
-  |   |   |   |   |  
+# 🤖 Desk Assistance Robot
 
-<!--EndFragment-->
-</body>
-</html>
+A compact and quiet robot designed to assist users on a desk by delivering
+small tools, stationery, components, and other desk items.
+
+## 📌 Problem Definition
+
+Design a compact, quiet desk assistant robot that delivers small tools and
+stationery within 10 seconds to improve workspace efficiency.
+
+The robot uses ultrasonic sensors to detect obstacles and IR sensors to
+detect desk edges and prevent falling.
+
+The system features a modular structure that allows wheels or the battery
+to be replaced in under 5 minutes.
+
+## 🎯 Objectives
+
+- Deliver requested items within 10 seconds.
+- Detect and avoid obstacles.
+- Detect desk edges and prevent falls.
+- Provide easy user control.
+- Maintain a compact design.
+- Make the robot easy to maintain.
+- Operate quietly.
+- Carry small desk items efficiently.
+
+## ⚙️ Functions
+
+- Deliver small tools and stationery.
+- Move using motor-driven wheels.
+- Detect obstacles using ultrasonic sensors.
+- Detect desk boundaries using IR sensors.
+- Accept commands through buttons or a simple interface.
+- Operate using a rechargeable battery.
+- Allow modular replacement of wheels and battery.
+
+## 📏 Design Constraints
+
+| Parameter | Requirement |
+|---|---|
+| Maximum payload | 500 g |
+| Maximum dimensions | 20 × 20 × 15 cm |
+| Operating time | Minimum 2 hours |
+| Maximum noise | 45 dB at 1 m |
+| Empty weight | Maximum 1.5 kg |
+| BOM cost | Below ₹3500 |
+| Battery | 2S/3S Li-ion |
+| Charging | 5V/2A USB-C |
+| Item delivery time | Within 10 seconds |
+| Maintenance | Wheel/battery replacement within 5 minutes |
+
+## 🔧 Sensors and Components
+
+- Ultrasonic sensors
+- IR cliff sensors
+- Motor-driven wheels
+- Li-ion battery pack
+- Motor driver
+- Microcontroller
+- USB-C charging system
+- User control interface
+
+## 🚀 Working Principle
+
+1. The user selects or requests an item.
+2. The robot receives the command.
+3. The motors move the robot toward the required location.
+4. Ultrasonic sensors detect obstacles.
+5. IR sensors detect desk edges.
+6. The robot avoids obstacles and desk boundaries.
+7. The robot reaches the required location.
+8. The requested item can then be delivered to the user.
+
+## 🔋 Power System
+
+The robot uses an onboard 2S/3S Li-ion battery pack and supports
+recharging through a 5V/2A USB-C port.
+
+## 🛠️ Maintenance
+
+The robot is designed with a modular structure so that worn wheels or
+the battery can be replaced quickly.
+
+## 💰 Cost Constraint
+
+The Bill of Materials (BOM) should remain below **₹3500**.
+
+## 📊 Project Status
+
+**Project:** Desk Assistance Robot  
+**Version:** 1.3  
+**Status:** Design and Development
+
+## 👨‍💻 Future Improvements
+
+- Automatic item identification
+- Improved navigation
+- Mobile/app control
+- Better obstacle avoidance
+- Automatic docking and charging
+- Increased carrying capacity
+- Voice-based commands
+
+---
+
+### 📄 Project Documentation
+
+- [Problem Definition](problem-definition.md)
+- [Requirements](requirements.md)
+- [Questions and Answers](questions-and-answers.md)
+
+---
+
+## ⭐ Project Goal
+
+To develop an affordable, compact and reliable robotic assistant that
+can improve efficiency and convenience while working at a desk.
