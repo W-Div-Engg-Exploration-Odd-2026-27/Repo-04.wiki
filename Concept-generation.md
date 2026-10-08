@@ -44,17 +44,6 @@
 
 ---
 
-# Concept Design
-
-| Serial No. | Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4 |
-|:---:|---|---|---|---|---|
-| 1 | User input | Push buttons | Touchscreen | Voice command | Mobile app |
-| 2 | Display information | LCD | OLED | TFT display | LED display |
-| 3 | Give notifications | Buzzer | Speaker | LED indicator | Vibration motor |
-| 4 | Detect objects | IR sensor | Ultrasonic sensor | Camera | Proximity sensor |
-| 5 | Measure environment | LDR + LM35 | DHT11 | DHT22 | BME280 |
-| 6 | Move on desk | DC motors | Servo motors | Stepper motor | Wheel mechanism |
-| 7 | Power the robot | Battery pack | Rechargeable Li-ion | Power bank | USB supply |
 
 ---
 
