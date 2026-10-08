@@ -49,9 +49,7 @@
 
 # Activity 2 — Function Tree
 
-![alt](
-<img width="1672" height="941" alt="eco tree" src="https://github.com/user-attachments/assets/434d88e2-2eca-49e9-b8bd-d750cca5c826" />
-)
+[function tree](https://drive.google.com/file/d/1043KNY5fsFES7kFCFb_7UKYAZNJiCn1Z/view?usp=drive_link)
 
 # Project Functions
 
