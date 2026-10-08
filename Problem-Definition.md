@@ -29,7 +29,7 @@ The main objective of this project is to design and develop a compact, quiet, an
 | 1 | what is the main task of the robot? | Assist the user with quick tool delivery and desk management | ✅ | — | — |
 | 2 | What can the robot deliver? | Small tools,stationary,components,and other desk items | — | ✅ | — |
 | 3 | How does the user request an item? | The user can give a command using buttons or simple interface | — | ✅ | — |
-| 4 | How does the robot move? | It moves using motor driven wheels | — | ✅ | — |
+| 4 | How does the robot move? | Moves across the required working area | — | ✅ | — |
 | 5 | What is the maximum payload the robot can carry? | Up to 500 grams | — | — | ✅ |
 | 6 | What are the maximum physical dimensions of the robot? | Footprint cannot exceed 20cmx20cmx15cm | — | — | ✅ |
 | 7 | How does the robot detect obstacles? | Ultrasonic sensors detect obstacles | ✅ | — | — |
