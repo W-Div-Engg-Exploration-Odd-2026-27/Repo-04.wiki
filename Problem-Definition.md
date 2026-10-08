@@ -32,13 +32,13 @@ The main objective of this project is to design and develop a compact, quiet, an
 | 4 | How does the robot move? | Moves across the required working area | — | ✅ | — |
 | 5 | What is the maximum payload the robot can carry? | Up to 500 grams | — | — | ✅ |
 | 6 | What are the maximum physical dimensions of the robot? | Footprint cannot exceed 20cmx20cmx15cm | — | — | ✅ |
-| 7 | How does the robot detect obstacles? | Ultrasonic sensors detect obstacles | ✅ | — | — |
-| 8 | How does the robot detect avoid falling off edges? | IR cliff sensors detect desk boundaries | ✅ | — | — |
+| 7 | How does the robot detect obstacles? | Detects and responds to obstacles in its path | ✅ | — | — |
+| 8 | How does the robot detect avoid falling off edges? | Detects boundaries and avoids crossing them | ✅ | — | — |
 | 9 | How long must the robot operate on a single battery charge? | Minimum 2 hours of continuous operation | — | — | ✅ |
 | 10 | What is the goal regrading user reach time? | Deliver requested tools within 10 seconds across a standard desk surface | ✅ | — | — |
 | 11 | What is the maximum allowable operational noise level? | Noise must not exceed 45dB measured at 1-meter distance | — | — | ✅ |
-| 12 | How is the system powered? | Powered by a 2S/3S Li-ion battery pack | — | ✅ | — |
-| 13 | How is the system recharged? | Rechargeble via a 5V/2A USB-C port | — | ✅ | — |
+| 12 | How is the system powered? | Operates using a rechargeable power source | — | ✅ | — |
+| 13 | How is the system recharged? | Recharged through a standard charging connection | — | ✅ | — |
 | 14 | What is the maximum acceptable total weight of the robot? | Total empty weight must not exceed 1.5kg | — | — | ✅ |
 | 15 | What is the total devepolment and production cost limit? | Bill of materials cost must remain under Rs.3500 | — | — | ✅ |
 | 16 | What is goal regarding ease of maintenance and assembly? | Designed modularly so worn wheels or battery can be replaced in 5 minutes | ✅ | — | — |
